@@ -1,0 +1,54 @@
+<svg width="36" height="35" viewBox="0 0 36 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="1" y="4.5" width="34" height="29" rx="2" fill="black" fill-opacity="0.01" stroke="#03110D" stroke-width="2"/>
+<mask id="path-2-inside-1_196_23" fill="white">
+<rect x="4.5" y="10.0061" width="4.5" height="4.5926" rx="0.5"/>
+</mask>
+<rect x="4.5" y="10.0061" width="4.5" height="4.5926" rx="0.5" fill="black" fill-opacity="0.01" stroke="#03110D" stroke-width="2" mask="url(#path-2-inside-1_196_23)"/>
+<mask id="path-3-inside-2_196_23" fill="white">
+<rect x="4.5" y="17.6605" width="4.5" height="4.5926" rx="0.5"/>
+</mask>
+<rect x="4.5" y="17.6605" width="4.5" height="4.5926" rx="0.5" fill="black" fill-opacity="0.01" stroke="#03110D" stroke-width="2" mask="url(#path-3-inside-2_196_23)"/>
+<mask id="path-4-inside-3_196_23" fill="white">
+<rect x="4.5" y="25.3148" width="4.5" height="4.5926" rx="0.5"/>
+</mask>
+<rect x="4.5" y="25.3148" width="4.5" height="4.5926" rx="0.5" fill="black" fill-opacity="0.01" stroke="#03110D" stroke-width="2" mask="url(#path-4-inside-3_196_23)"/>
+<mask id="path-5-inside-4_196_23" fill="white">
+<rect x="12" y="10.0061" width="4.5" height="4.5926" rx="0.5"/>
+</mask>
+<rect x="12" y="10.0061" width="4.5" height="4.5926" rx="0.5" fill="black" fill-opacity="0.01" stroke="#03110D" stroke-width="2" mask="url(#path-5-inside-4_196_23)"/>
+<mask id="path-6-inside-5_196_23" fill="white">
+<rect x="12" y="17.6605" width="4.5" height="4.5926" rx="0.5"/>
+</mask>
+<rect x="12" y="17.6605" width="4.5" height="4.5926" rx="0.5" fill="black" fill-opacity="0.01" stroke="#03110D" stroke-width="2" mask="url(#path-6-inside-5_196_23)"/>
+<mask id="path-7-inside-6_196_23" fill="white">
+<rect x="12" y="25.3148" width="4.5" height="4.5926" rx="0.5"/>
+</mask>
+<rect x="12" y="25.3148" width="4.5" height="4.5926" rx="0.5" fill="black" fill-opacity="0.01" stroke="#03110D" stroke-width="2" mask="url(#path-7-inside-6_196_23)"/>
+<mask id="path-8-inside-7_196_23" fill="white">
+<rect x="19.5" y="10.0061" width="4.5" height="4.5926" rx="0.5"/>
+</mask>
+<rect x="19.5" y="10.0061" width="4.5" height="4.5926" rx="0.5" fill="black" fill-opacity="0.01" stroke="#03110D" stroke-width="2" mask="url(#path-8-inside-7_196_23)"/>
+<mask id="path-9-inside-8_196_23" fill="white">
+<rect x="19.5" y="17.6605" width="4.5" height="4.5926" rx="0.5"/>
+</mask>
+<rect x="19.5" y="17.6605" width="4.5" height="4.5926" rx="0.5" fill="black" fill-opacity="0.01" stroke="#03110D" stroke-width="2" mask="url(#path-9-inside-8_196_23)"/>
+<mask id="path-10-inside-9_196_23" fill="white">
+<rect x="19.5" y="25.3148" width="4.5" height="4.5926" rx="0.5"/>
+</mask>
+<rect x="19.5" y="25.3148" width="4.5" height="4.5926" rx="0.5" fill="black" fill-opacity="0.01" stroke="#03110D" stroke-width="2" mask="url(#path-10-inside-9_196_23)"/>
+<mask id="path-11-inside-10_196_23" fill="white">
+<rect x="27" y="10.0061" width="4.5" height="4.5926" rx="0.5"/>
+</mask>
+<rect x="27" y="10.0061" width="4.5" height="4.5926" rx="0.5" fill="black" fill-opacity="0.01" stroke="#03110D" stroke-width="2" mask="url(#path-11-inside-10_196_23)"/>
+<mask id="path-12-inside-11_196_23" fill="white">
+<rect x="27" y="17.6605" width="4.5" height="4.5926" rx="0.5"/>
+</mask>
+<rect x="27" y="17.6605" width="4.5" height="4.5926" rx="0.5" fill="black" fill-opacity="0.01" stroke="#03110D" stroke-width="2" mask="url(#path-12-inside-11_196_23)"/>
+<mask id="path-13-inside-12_196_23" fill="white">
+<rect x="27" y="25.3148" width="4.5" height="4.5926" rx="0.5"/>
+</mask>
+<rect x="27" y="25.3148" width="4.5" height="4.5926" rx="0.5" fill="black" fill-opacity="0.01" stroke="#03110D" stroke-width="2" mask="url(#path-13-inside-12_196_23)"/>
+<rect x="4.0498" y="0.75" width="2.7" height="6.0926" rx="1.35" fill="#F5F5DC" stroke="#03110D" stroke-width="1.5"/>
+<rect x="16.0498" y="0.75" width="2.7" height="6.0926" rx="1.35" fill="#F5F5DC" stroke="#03110D" stroke-width="1.5"/>
+<rect x="28.0498" y="0.75" width="2.7" height="6.0926" rx="1.35" fill="#F5F5DC" stroke="#03110D" stroke-width="1.5"/>
+</svg>
