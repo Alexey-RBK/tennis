@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="preload" href="fonts/ofont.ru_Bounded.ttf" as="шрифты" type="шрифты/ttf" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tennis Plus</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flatpickr/4.6.13/flatpickr.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/vanillajs-datepicker@1.3.0/dist/css/datepicker.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/vanillajs-datepicker@1.3.0/dist/js/datepicker-full.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+
+    <!-- Стили Pikaday -->
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/pikaday/css/pikaday.css">
+
+<!-- Скрипт Pikaday -->
+<script src="https://cdn.jsdelivr.net/npm/pikaday/pikaday.min.js"></script>
+
+    <script src="script.JS"  defer></script>
+</head>
+<body>   
+    <main>
+
+        <header>
+            <div class="background">
+                <div class="container_header">
+                    <div class="header">
+
+                        <div class="button">
+                            <div class="Logo"><a href="index.html" class="Logo_1">Tennis Plus</a></div>
+                            <div><a href="index.html" class="">ГЛАВНАЯ</a></div>
+                            <div><a href="tourney.html" class="">ТУРНИРЫ</a></div>
+                            <div><a href="book.html" class="">БРОНЬ</a></div>
+                            <div><a href="beginner.html" class="">НОВИЧКАМ</a></div>
+                            <div><a href="club.html" class="">О КЛУБЕ</a></div>
+                            <div><a href="http://85.175.212.18:8080/69d62828-a564-4371-95b4-6a2f45a93230.html" target="_blank">ТРАНСЛЯЦИЯ</a></div>
+                        </div>
+
+                        <div class="burger_header">
+                            <div class="container_burger_header">
+                                <div class="Logo_burger_main_page"><a href="index.html">Tennis Plus</a></div>
+
+                                <!-- Бургер-кнопка -->
+                                <button class="burger-menu" aria-label="Открыть меню" aria-expanded="false">
+                                    <span class="burger_line_main_page"></span>
+                                    <span class="burger_line_main_page"></span>
+                                    <span class="burger_line_main_page"></span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Всплывающее окно меню -->
+                        <div class="menu-overlay" id="menuOverlay">
+                            <div class="menu-window">
+                                <button class="close-menu" aria-label="Закрыть меню">&times;</button>
+                                <div class="menu-content"> <!-- Новый контейнер для меню -->
+                                <nav class="mobile-menu">
+                                    <a href="index.html">ГЛАВНАЯ</a>
+                                    <a href="tourney.html">ТУРНИРЫ</a>
+                                    <a href="book.html">БРОНЬ</a>
+                                    <a href="beginner.html">НОВИЧКАМ</a>
+                                    <a href="club.html">О КЛУБЕ</a>
+                                    <a href="http://85.175.212.18:8080/26a50c5d-e299-4ceb-8f65-bf435e775b0a.html" target="_blank">ТРАНСЛЯЦИЯ</a>
+                                </nav>
+                                </div>
+                            </div>
+                            </div>
+                    </div>
+
+                    <div class="welcome_page">
+                            <div class="animated-block logo_2"><p>Tennis Plus</p></div>
+                            <div class="animated-block passage"><p>Место, где люди превращают амбиции в результаты</p></div>
+                            <div class="animated-block button_sign_up">
+                            <button class="btn-signup" data-modal-target="#registration-modal">ЗАПИСАТЬСЯ</button>
+                            </div>
+
+
+                            <div class="nether_shading"></div>
+                    </div>
+
+                    <div class="modal" id="registration-modal" style="display: none;">
+                        <div class="modal-content">
+                            <div class="header_modal_content">
+                                <span class="modal-close"><img src="images/corner 1.png" alt=""></span>
+                                <div class="registration_modal_content">РЕГИСТРАЦИЯ</div>
+                            </div>
+                            <form id="registrationForm">
+                            <div class="form-group">
+                                <label for="fullName">ФИО</label>
+                                <input type="text" id="fullName" name="fullName" placeholder="Иванов Иван Иванович" required>
+                                <div class="error-message" id="fullNameError"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Телефон</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+                                <div class="error-message" id="phoneError"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                                <div class="error-message" id="emailError"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="birthDate">Дата рождения</label>
+
+                                <div class="date-input-container">
+                                    <input
+                                    type="text"
+                                    id="birthDate"
+                                    name="birthDate"
+                                    placeholder="дд.мм.гггг"
+                                    maxlength="10"
+                                    required
+                                    inputmode="none"
+                                    >
+                                    <button
+                                    type="button"
+                                    aria-label="Открыть календарь"
+                                    class="calendar-icon"
+                                    id="calendarTrigger"
+                                    >
+                                    <img src="images/Group 31.svg" alt="Календарь">
+                                    </button>
+                                </div>
+                                
+                                <div id="birthDateError" class="error-message" style="display: none;"></div>
+
+                                <div id="calendarModal" class="calendar-modal" style="display: none;">
+                                    <div class="calendar-content">
+                                        <div class="calendar-header">
+                                        <div class="month-year-container">
+                                            <span id="currentMonth" class="current-month-label"></span>
+                                            <span id="currentYear" class="current-year-label"></span> 
+                                        <div class="year-picker">
+                                        <div class="button_year_nav">   
+                                            <button type="button" class="year-nav" id="prevYear" aria-label="Предыдущий год"><img width="15" height="15" src="https://img.icons8.com/ios/50/collapse-arrow--v2.png" alt="collapse-arrow--v2"/></button>
+                                            <button type="button" class="year-nav" id="nextYear" aria-label="Следующий год"><img width="15" height="15" src="https://img.icons8.com/ios/50/expand-arrow--v2.png" alt="expand-arrow--v2"/></button>
+                                        </div>
+                                            <div id="yearDropdown" class="year-dropdown" style="display: none;">
+                                            <div class="year-selector-header">
+                                            <span class="year-selector-title">Выберите год</span>
+                                            <input type="number" id="yearInput" class="year-input" placeholder="Введите год">
+                                            </div>
+                                            <div id="yearsScroller" class="years-scroller">
+                                            <div id="yearList" class="year-list"></div>
+                                            </div>
+                                        </div>
+                                        </div>
+
+
+
+
+                                        </div>
+                                        <button type="button" id="closeCalendarBtn" class="close-btn" aria-label="Закрыть календарь">&times;</button>
+                                        </div>
+
+                                        <div class="calendar-nav-controls">
+                                        <button type="button" class="calendar-nav" id="prevMonth" aria-label="Предыдущий месяц"><img width="15" height="15" src="https://img.icons8.com/ios/50/FFFFFF/back--v1.png" alt="back--v1"/></button>
+                                        <button type="button" class="calendar-nav" id="nextMonth" aria-label="Следующий месяц"><img width="15" height="15" src="https://img.icons8.com/ios/50/FFFFFF/forward--v1.png" alt="forward--v1"/></button>
+                                        </div>
+
+                                        <div class="calendar-weekdays">
+                                        <div>Пн</div><div>Вт</div><div>Ср</div><div>Чт</div>
+                                        <div>Пт</div><div>Сб</div><div>Вс</div>
+                                        </div>
+
+                                        <!-- Основной календарь -->
+                                        <div id="calendarGrid" class="calendar-grid"></div>
+                                    </div>
+                                    </div>
+
+
+
+
+                            </div>
+
+                            <button type="submit" class="submit-btn">Зарегистрироваться</button>
+                            </form>
+                        </div>
+                    </div>
+
+
+
+
+
+                    
+                   <!-- НОВОЕ: МОДАЛЬНОЕ ОКНО ПОДТВЕРЖДЕНИЯ EMAIL -->
+                    <!-- Окно ввода кода подтверждения -->
+<!-- Модальное окно подтверждения кода -->
+<div class="auth-modal" id="emailVerificationModal" style="display: none;">
+  <div class="auth-card">
+    <button type="button" class="auth-close-btn" aria-label="Закрыть окно">&times;</button>
+    
+    <h3 class="auth-title">Подтверждение регистрации</h3>
+    
+    <p class="auth-subtitle">
+      Мы отправили код на почту: 
+      <strong id="confirmationEmail"></strong>
+    </p>
+
+    <input 
+      type="text" 
+      id="verificationCodeInput" 
+      placeholder="000000" 
+      maxlength="6" 
+      class="auth-code-input"
+      autocomplete="one-time-code"
+      inputmode="numeric"
+    >
+    
+    <p id="codeError" class="auth-error-message"></p>
+    
+    <button id="submitVerificationCode" class="auth-btn-confirm">Подтвердить</button>
+    <button id="resendCode" class="auth-btn-resend">Отправить код повторно</button>
+  </div>
+</div>
+
+
+
+
+                        
+<script>
+ const registrationForm = document.getElementById('registrationForm');
+const emailInput = document.getElementById('email');
+const verificationModal = document.getElementById('emailVerificationModal');
+const confirmationEmailEl = document.getElementById('confirmationEmail');
+const codeInput = document.querySelector('.auth-code-input');
+const submitVerificationBtn = document.querySelector('.auth-btn-confirm');
+const codeErrorEl = document.querySelector('.auth-error-message');
+const resendCodeBtn = document.querySelector('.auth-btn-resend');
+
+// Закрытие по крестику
+document.querySelectorAll('.auth-close-btn').forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    const modal = e.target.closest('.auth-modal');
+    if (modal) modal.style.display = 'none';
+  });
+});
+
+// Закрытие по клику вне окна
+window.addEventListener('click', function(event) {
+  if (event.target.classList.contains('auth-modal')) {
+    event.target.style.display = 'none';
+  }
+});
+
+// Отправка формы → запрос кода
+registrationForm.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  codeErrorEl.textContent = '';
+  codeInput.value = '';
+
+  const email = emailInput.value.trim();
+  if (!email) {
+    alert('Введите email');
+    return;
+  }
+
+  try {
+    const res = await fetch('http://localhost:3000/send-verification-code', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email }),
+    });
+    const data = await res.json();
+
+    if (!res.ok || !data.success) {
+      throw new Error(data.error || 'Ошибка отправки кода');
+    }
+
+    confirmationEmailEl.textContent = email;
+    verificationModal.style.display = 'flex'; // важно: modal — это flex-контейнер
+    resendCodeBtn.style.display = 'inline-block';
+  } catch (err) {
+    console.error(err);
+    alert('Не удалось отправить код. Проверь консоль сервера и .env');
+  }
+});
+
+// Подтверждение кода
+submitVerificationBtn.addEventListener('click', async () => {
+  const email = confirmationEmailEl.textContent;
+  const code = codeInput.value.trim();
+
+  if (!code || code.length !== 6) {
+    codeErrorEl.textContent = 'Введите 6 цифр';
+    return;
+  }
+  codeErrorEl.textContent = '';
+
+  try {
+    const res = await fetch('http://localhost:3000/verify-code', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email, code }),
+    });
+    const data = await res.json();
+
+    if (!res.ok || !data.success) {
+      codeErrorEl.textContent = data.error || 'Неверный код';
+      return;
+    }
+
+    alert('Код подтверждён! Теперь можно завершить регистрацию.');
+    verificationModal.style.display = 'none';
+    // Здесь можно добавить логику «завершить регистрацию»
+  } catch (err) {
+    console.error(err);
+    codeErrorEl.textContent = 'Ошибка соединения с сервером';
+  }
+});
+
+// Повторная отправка кода
+resendCodeBtn.addEventListener('click', async () => {
+  const email = confirmationEmailEl.textContent;
+  codeErrorEl.textContent = '';
+  codeInput.value = '';
+
+  resendCodeBtn.disabled = true;
+  resendCodeBtn.textContent = 'Отправка...';
+
+  try {
+    const res = await fetch('http://localhost:3000/send-verification-code', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email }),
+    });
+    const data = await res.json();
+    if (!res.ok || !data.success) {
+      throw new Error(data.error);
+    }
+    alert('Код повторно отправлен на почту');
+  } catch (err) {
+    console.error(err);
+    codeErrorEl.textContent = 'Не удалось повторно отправить код';
+  } finally {
+    resendCodeBtn.disabled = false;
+    resendCodeBtn.textContent = 'Отправить код повторно';
+  }
+});
+
+
+</script>
+
+                    
+
+                   
+</div>
+
+                </div>
+            </div>
+        </header>
+
+         <section>
+            <div class="two_page">
+                <div class="container_two_page"> 
+
+                    <div class="nether_shading_2"></div> 
+                    <div class="container_main_information">
+                        <div class="container_into">   
+
+                            <div class="container_picture_1">
+                                <img src="images/picture_main.png">
+                            </div>
+
+                            <div class="information_or_club">
+                                <div class="Logo_3">Tennis Plus</div>
+                                <div class="text">Клуб создан в 1996 году группой теннисных альтуристов. Наша цель — дать возможность любителям тенниса с комфортом играть на ухоженных площадках с живописными видами за небольшую сумму и трудолюбие. Именно на инициативе и желании играть, продвигать теннис, до сих пор существует и процветает этот клуб.</div>                                
+                            </div>
+                        
+                        </div>
+                    </div>
+                   <canvas class="line_two_page" id="canvasCurve"></canvas> 
+                </div>               
+            </div>
+        </section>
+
+        <section>
+            <div class="three_page">              
+                    <div class="window-container">  
+                         <div class="window-content">
+                                    <img src="images/button_main.png" alt="Параллакс-эффект">
+                            <div class="window-mask">
+                                <div class="buttton_values"><div  class="buttton_values_2"><a href="club.html#idealogy" class="btn">ИДЕАЛОГИЯ</a></div></div>
+                                <div class="nether_shading_3"></div>
+                                <div class="nether_shading_4"></div>
+                            </div>
+                        </div> 
+
+                        <div class="window-content_2">
+                                 <img src="images/button_main_2.png" alt="Параллакс-эффект">      
+                            <div class="window-mask_2">
+                                    <div class="buttton_values"><div  class="buttton_values_2"><a href="club.html#advantages" class="btn">ПРЕИМУЩЕСТВА</a></div></div> 
+                                    <div class="nether_shading_3"></div>
+                                    <div class="nether_shading_4"></div>
+                             </div> 
+                         </div>               
+                    </div>                   
+                             
+            </div>
+        </section>
+
+       <section class="beginner_main_page">
+            <div class="container_beginner_main_page">
+                <div class="header_beginner_main">НОВИЧКАМ</div>
+                <div class="list-container">
+                <ol class="flex-list">
+                    <li class="list-item animate-bottom">
+                    <div class="content">Сделайте всего 4 шага, чтобы стать членом нашего клуба:</div>
+                    </li>
+                    <li class="list-item animate-bottom">
+                    <div class="content">Кликните на кнопку “записаться”</div>
+                    </li>
+                    <li class="list-item animate-bottom">
+                    <div class="content">Заполните форму, чтобы мы связались с вами</div>
+                    </li>
+                    <li class="list-item animate-bottom">
+                    <div class="content">После нашего звонка, оплатите абонемент в размере 9000 руб или же поштучно 200 руб за 1 день.</div>
+                    </li>
+                    <li class="list-item animate-bottom">
+                    <div class="content">Вступи в группу TG, где сможешь найти единомышленника и наслаждайся игрой</div>
+                    </li>
+                </ol>
+                </div>
+
+                <div class="button-group">
+                <div><a href="index.html">О КЛУБЕ</a></div>
+                <div><a href="beginner.html">ЗАПИСАТЬСЯ</a></div>
+                <div><a href="book.html">БРОНИРОВАТЬ</a></div>
+                </div>
+
+                <!-- Мобильная версия кнопок -->
+                <div class="button-group-mobile">
+                <a href="index.html" class="btn-mobile">О КЛУБЕ</a>
+                <a href="beginner.html" class="btn-mobile">ЗАПИСАТЬСЯ</a>
+                <a href="book.html" class="btn-mobile">БРОНИРОВАТЬ</a>
+                </div>
+            </div>
+        </section>
+
+
+        <section>
+            <div class="background-container" id="bg-container">
+                <div class="beginner">
+                    <div class="container_beginner">
+                        <div class="container_text">
+                            
+                            <div class="animate-bottom">НОВИЧКАМ</div>
+
+                            <div class="animate-bottom">Обязательным критерием вступления в клуб является активное участие в воскресниках и субботниках. 
+                                Мы поощряем людей, которые активно участвуют в субботниках и готовы снизить плату за абонемент, 
+                                если человек присутствовал более 8 раз.Также новичкам мы бесплатно предоставим теннисные ракетки и мячи.</div>
+
+                            <div class="animate-bottom">Стоимость абонемента — 4000 руб, но если человек активно учавствовал в жизни клуба мы понизим стоимость
+                                    и она будет равна 1000 руб или же абсолютно бесплатной. Аренда корта на 1 день - 200 руб.</div>
+                    
+                            <div class="animate-bottom">У нас существует группа в Тг, где вы сможете найти себе спариннг партнера. (Вас в нее добавят, как только мы свяжемся с вами).</div>
+
+                        </div> 
+                    </div>
+                </div>               
+            </div>
+        </section>
+
+        <section class="container_search_main">
+            <div class="container_search">
+                <div class="search">
+                    <div class="animate-bottom">
+                        <div class="address">
+                            <p class="address_text">Адрес</p>
+                            <p>Г. Тамбов, Дворики, УЛ. Рассказовская за Д.15.</p>
+                        </div>
+                    </div>
+                    <div class="animate-bottom">
+                        <div class="time">
+                            <p class="time_text">Время работы</p>
+                            <p>Ежедневно 7:00 - 23:00</p>
+                        </div>
+                    </div>
+                    <div class="animate-bottom">
+                        <div class="phone">
+                            <p class="phone_text">Телефон</p>
+                            <p>8 915 672 40 58</p>
+                        </div>
+                    </div>
+                    <div class="animate-bottom">
+                        <div class="Tg_VK">
+                            <p class="Tg_VK_text">Группы TG и VK</p>
+                                <div class="button_community">
+                                    <div class=""><a href="https://vk.com/tennisplustambov" target="_blank"><img src="images/vk (1) 1.png" alt=""></a></div>
+                                    <div class=""><a href="https://core.telegram.org/widgets" target="_blank"><img src="images/telegram (3) 1.png" alt=""></a></div>
+                                </div>
+                        </div>
+                    </div>
+                    </div>
+
+                    <div class="mepps">
+                        <div id="map-wrapper">
+                            <script
+                            type="text/javascript"
+                            charset="utf-8"
+                            async
+                            src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Aa196392cd9538bd86978c50031c9edec50c9a6828a4a387e5731839c49a7a248&amp;width=600&amp;height=600&amp;lang=ru_RU&amp;scroll=true">
+                            </script>
+                        </div>
+                    </div>
+            </div>
+        </section> 
+
+        <section>
+            <div class="background_quote_club">
+                <div class="quote_club">
+                    <div class="container_quote_club">
+                        <div class="text_quote_club"><div class="animate-bottom">«Tennis Plus — место, где грунт проверяет на стойкость и вознаграждает тех, кто умеет ждать и действовать»</div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+       
+        <footer>
+        <div class="footer_main_page">    
+            <div class="container_footer">
+                <div class="logo_footer">
+                    <div class="logo_4"><a href="index.html">Tennis Plus</a></div>
+                    <div class="">© 1996 — 2025. Все права защищены.</div>
+                </div>
+                    <div class="container_footer_button">
+                        <div class="container_footer_button_1">
+                            <div class="button_main"><a href="index.html">ГЛАВНАЯ</a></div>
+                            <div class="button_tourney"><a href="tourney.html">ТУРНИР</a></div>
+                            <div class="button_subscribe"><a href="beginner.html">ЗАПИСАТЬСЯ</a></div>
+                        </div>
+                        <div class="container_footer_button_2">
+                            <div class="button_book"><a href="book.html">БРОНИРОВАТЬ</a></div>
+                            <div class="button_club"><a href="club.html">О КЛУБЕ</a></div>
+                            <div class="button_translation"><a href="http://85.175.212.18:8080/26a50c5d-e299-4ceb-8f65-bf435e775b0a.html"target="_blank">ТРАНСЛЯЦИЯ</a></div>
+                        </div>
+                    </div>
+                <div>
+                    <div class="button_community_2">
+                        <div class=""><a href="https://vk.com/tennisplustambov"target="_blank"><img src="images/vk 1.png"></a></div>
+                        <div class=""><a href="https://core.telegram.org/widgets"target="_blank"><img src="images/telegram (2) 1.png"></a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </footer>
+    
+    </main>   
+
+<button id="scrollToTopBtn" title="Вернуться наверх">
+ <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAABCklEQVR4nO3TPS9EQRTG8d1NNlZHQ0UhChXl1vSi4juIVrR8AzSik4hEI+io+TBUSiTCTyY5G1NsZF/s3UTmn9xkMufM8zzn3rm1WqFQKAwIJv0wUasazGcB5sYRYCMLsD6OAJdZgIuqzafxio940nqqygCnMfkZzmN9UpX5Gr5i6gUs4g2fWB21+QpeYuLdbH8v9lJteVTmbTyH0RXqWa2O66ilnvZfGtexg/cwuEerS18raqJ3Ow85zCt/zH63YzR/6W9GT4eHpNGvaSMu2m1ctsQTNvvQ2Mo+V9K4Cc1GL4eXsgnSTT8c5B9PZ3AUGh2Wej18h33M9GvcRWsWB0lzWK1CoVD4n3wD6B+KhZ/rlOcAAAAASUVORK5CYII=" alt="collapse-arrow">
+</button>
+
+
+
+
+
+
+
+</body>
+</html>
